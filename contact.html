@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Me contacter</title>
+    <div id="Home-Page-Top"></div>
+    <link rel="stylesheet" href="styles/app.css">
+    <link rel="stylesheet" href="styles/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<!-- Début barre de navigation-->
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Menu principal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="personnages.html">Personnages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="musiques.html">Musiques</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="apropos.html">À propos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="contact.html">Me contacter</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Rechercher" aria-label="Search"/>
+        <button class="btn" type="submit">Rechercher</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- Fin barre de navigation-->
+
+<div class="principal">
+  <div class="card" style="width: 50rem;">
+    <div class="card-body">
+        <section>
+          <h5 class="card-title">Comment me contacter ?</h5>
+          <p class="card-text">Si vous souhaitez me contacter, peu importe le motif, je vous invite à m'envoyer un courriel à l'adresse ci-dessous !</p></br>
+        </section>
+        <section>
+          <a href="mailto:charlotte.david@etu.cegepdrummond.ca"><button type="button" class="btn">charlotte.david@etu.cegepdrummond.ca</button></a>
+        </section>
+        <section>
+          <p class="card-text"></br>Ou alors, si vous préférez, vous pouvez remplir ce formulaire et je vous répondrai par courriel.</p></br>
+        </section>
+        <section>
+          <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label card-text">Adresse courriel à laquelle vous souhaitez que j'envoie ma réponse :</label>
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="nom.prenom@example.com">
+          </div>
+          <div class="mb-3">
+            <label for="exampleFormControlTextarea1" class="form-label card-text">Contenu du message :</label>
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+          </div>
+        </section>
+    </div>
+  </div>
+</div>
+</body>

@@ -1,0 +1,55 @@
+:root{
+  --couleur-principale: #860b0b;
+  --couleur-secondaire: #d38900;
+  --couleur-background: #363738;
+  --couleur-bg-cartes: #3d1f00d5;
+  --couleur-texte-cartes: #d38900;
+  --couleur-titres-cartes:#af0b0b;
+}
+
+.active {
+  color: var(--couleur-secondaire)!important;
+}
+
+body {
+  background-color: var(--couleur-background)!important;
+  background-image: url("../images/maison.png")!important;
+  background-size: cover;
+  background-blend-mode: overlay;
+}
+
+.principal {
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background-color: var(--couleur-bg-cartes)!important;
+}
+
+.card-title {
+  color: var(--couleur-titres-cartes)!important;
+  text-decoration: underline!important;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 24px!important;
+}
+
+.card-text {
+  color: var(--couleur-texte-cartes)!important;
+  font-family: Georgia!important;
+  font-size: 20px!important;
+}
+
+.text-center {
+  color: var(--couleur-texte-cartes)!important;
+}
+
+.navbar {
+  background-color: var(--couleur-principale);
+  font-weight: bold;
+}
+
+.btn{
+  background-color: var(--couleur-secondaire)!important;
+  color:var(--couleur-principale)!important;
+}
