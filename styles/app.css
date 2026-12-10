@@ -11,6 +11,10 @@
   color: var(--couleur-secondaire)!important;
 }
 
+.link-warning {
+  color: var(--couleur-texte-cartes);
+}
+
 body {
   background-color: var(--couleur-background)!important;
   background-image: url("../images/maison.png")!important;
